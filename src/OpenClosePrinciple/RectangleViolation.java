@@ -1,0 +1,19 @@
+package OpenClosePrinciple;
+
+public class RectangleViolation {
+	private double width;
+	private double height;
+
+	public RectangleViolation(double width, double height) {
+	this.width = width;
+	this.height = height;
+	}
+
+	public double getWidth() {
+		return width;
+	}
+
+	public double getHeight() {
+		return height;
+	}
+}
